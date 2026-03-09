@@ -1,2 +1,3 @@
 # End-to-End-Retail-Performance-and-Behavioral-Analytics---RetailNova-Inc.
-RetailNova Inc. sales analytics project analyzing multi-category retail data from online and offline channels. The project identifies sales trends, product performance, customer behavior, return patterns, and regional profitability issues to generate data-driven insights and business improvement recommendations.
+RetailNova Inc. is a mid-sized retail company that sells a wide range of consumer products including electronics, apparel,home & kitchen, and personal care items. The company operates both online and offline channels, giving customers the flexibility to shop from anywhere. 
+Over the last few years, RetailNova has experienced rapid growth in online orders, especially during the pandemic. However, recent quarters have seen increased product returns, customer churn, and declining profitability in certain regions and product categories. 
